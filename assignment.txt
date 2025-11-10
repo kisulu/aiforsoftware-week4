@@ -1,0 +1,40 @@
+Week 4 Assignment: AI in Software Engineering
+Theme: "Building Intelligent Software Solutions" 💻🤖
+Case Study: AI in DevOps – Automating Deployment Pipelines
+
+Objective
+
+This assignment evaluates your understanding of AI applications in software engineering through theoretical analysis, practical implementation, and ethical reflection. You will demonstrate how AI can automate tasks, enhance decision-making, and address challenges in software development.
+
+Submission Guidelines
+
+Code: Well-commented scripts/notebooks. (Shared on Github)
+
+Report: PDF with answers, screenshots, and reflections. (Shared on Community as an article)
+
+Presentation: A 3-minute video demo of your AI implementation. (Shared in Groups for Peer reviews)
+
+Grading Rubric
+Criteria	Weight
+Theoretical Depth & Accuracy	30%
+Code Functionality & Quality	50%
+Ethical Reflection	10%
+Creativity & Presentation	10%
+Tools & Resources
+
+-------------Starts Here-----------------------------------------------------
+Answer:
+AIOps (Artificial Intelligence for IT Operations) enhances software deployment efficiency by automating routine DevOps tasks and predicting system anomalies.
+Two key improvements include:
+
+Anomaly Detection: AI identifies abnormal deployment metrics or failures before they impact production, minimizing downtime.
+
+Predictive Scaling: AI analyzes usage trends and automatically allocates resources during deployment, improving performance and cost-efficiency.
+Overall, AIOps makes deployment faster, more reliable, and less error-prone.
+
+💻 Part 2: Practical Implementation (60%)
+Task 1: AI-Powered Code Completion
+
+Task 2: Automated Testing with AI (Selenium IDE / Testim.io)
+
+Task 3: Predictive Analytics for Resource Allocation
